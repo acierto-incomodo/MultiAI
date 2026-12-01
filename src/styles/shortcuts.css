@@ -51,16 +51,12 @@ body {
   color: var(--md-ref-palette-on-background);
   line-height: 1.6;
   background-image:
-    radial-gradient(
-      circle at 15% 50%,
+    radial-gradient(circle at 15% 50%,
       rgba(255, 213, 79, 0.05) 0%,
-      transparent 50%
-    ),
-    radial-gradient(
-      circle at 85% 30%,
+      transparent 50%),
+    radial-gradient(circle at 85% 30%,
       rgba(255, 213, 79, 0.03) 0%,
-      transparent 50%
-    );
+      transparent 50%);
 }
 
 .app-container {
@@ -241,8 +237,7 @@ body {
   color: var(--md-ref-palette-primary);
   margin-bottom: 20px;
   padding-bottom: 10px;
-  border-bottom: 1px solid
-    var(--md-ref-palette-surface-variant-transparent);
+  border-bottom: 1px solid var(--md-ref-palette-surface-variant-transparent);
   display: flex;
   align-items: center;
   gap: 12px;
@@ -259,8 +254,7 @@ body {
   padding: 12px 8px;
   border-radius: 8px;
   transition: background-color 0.2s ease;
-  border-bottom: 1px solid
-    var(--md-ref-palette-surface-variant-transparent);
+  border-bottom: 1px solid var(--md-ref-palette-surface-variant-transparent);
 }
 
 .shortcut-item:last-child {
@@ -358,6 +352,7 @@ body {
 }
 
 @keyframes float {
+
   0%,
   100% {
     transform: translateY(0px) rotate(0deg);

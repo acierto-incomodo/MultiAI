@@ -24,7 +24,8 @@
   "dependencies": {
     "@banegasn/m3-button": "^2.2.5",
     "electron-log": "^5.4.4",
-    "electron-updater": "^6.8.11"
+    "electron-updater": "^6.8.11",
+    "motion": "^14.14.0"
   },
   "devDependencies": {
     "electron": "^45.5.0",
