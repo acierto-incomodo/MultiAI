@@ -3,7 +3,7 @@ name: MultiAI - Build
 on:
   push:
     branches:
-      - main
+      - principal
 
   workflow_dispatch:
 
