@@ -3,7 +3,7 @@ name: MultiAI - Automatic Version Tag
 on:
   push:
     branches:
-      - principal
+      - main
 
 permissions:
   contents: write
