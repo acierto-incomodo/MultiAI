@@ -1,6 +1,6 @@
 {
   "name": "multiai",
-  "version": "1.3.8",
+  "version": "1.3.9",
   "description": "Centro de asistentes de inteligencia artificial",
   "main": "main.js",
   "desktopName": "com.stormgamesstudios.multiai",
@@ -25,10 +25,10 @@
     "@banegasn/m3-button": "^2.2.5",
     "electron-log": "^5.4.4",
     "electron-updater": "^6.8.11",
-    "motion": "^14.14.0"
+    "motion": "^15.0.2"
   },
   "devDependencies": {
-    "electron": "^45.5.0",
+    "electron": "^45.6.2",
     "electron-builder": "^26.18.0"
   },
   "build": {
